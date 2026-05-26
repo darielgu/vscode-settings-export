@@ -1,0 +1,7 @@
+[
+  {
+    "key": "ctrl+\\",
+    "command": "github.copilot.completions.toggle",
+    "when": "github.copilot.activated"
+  }
+]

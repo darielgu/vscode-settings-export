@@ -1,0 +1,85 @@
+{
+  "toolSets": {
+    "visualInspiration": {
+      "tools": [
+        "web.search",
+        "web.open",
+        "web.screenshot",
+        "image.extractPalette",
+        "image.detectLayout",
+        "notes.saveReference"
+      ],
+      "description": "Browse Dribbble/Behance/Awwwards, capture references, and extract layout + visual patterns (palette, spacing, hierarchy).",
+      "icon": "palette"
+    },
+    "componentDecomposer": {
+      "tools": [
+        "image.detectUIComponents",
+        "image.readText",
+        "ui.mapToComponentTree",
+        "ui.identifyReusableBlocks",
+        "notes.saveComponentSpec"
+      ],
+      "description": "Turn a reference screen into a component tree with reusable sections, states, and interactions.",
+      "icon": "blocks"
+    },
+    "styleTokenExtractor": {
+      "tools": [
+        "image.extractPalette",
+        "ui.inferTypographyScale",
+        "ui.detectSpacingSystem",
+        "ui.generateDesignTokens",
+        "notes.saveTokens"
+      ],
+      "description": "Infer design tokens (colors, typography, spacing, radii, shadows) from references and generate a token set.",
+      "icon": "sliders"
+    },
+    "uxPatternAnalyzer": {
+      "tools": [
+        "ui.identifyNavigationPatterns",
+        "ui.analyzeUserFlows",
+        "ui.detectMicroInteractions",
+        "a11y.auditHeuristics",
+        "notes.saveUXFindings"
+      ],
+      "description": "Analyze UX patterns and interaction behavior; flag usability and accessibility risks early.",
+      "icon": "route"
+    },
+    "frontendTranslatorReactTailwind": {
+      "tools": [
+        "repo.searchComponents",
+        "repo.readFile",
+        "ui.mapToTailwind",
+        "ui.mapToShadcn",
+        "ui.mapToRadix",
+        "code.generateReactComponents"
+      ],
+      "description": "Translate patterns into idiomatic React + Tailwind + shadcn/ui (Radix) components aligned with your codebase.",
+      "icon": "code"
+    },
+    "uiQualityControl": {
+      "tools": [
+        "code.runLint",
+        "code.runTypecheck",
+        "code.runTests",
+        "a11y.lint",
+        "ui.validateResponsive"
+      ],
+      "description": "Enforce consistency, responsiveness, and accessibility; run lint/typecheck/tests on generated UI code.",
+      "icon": "shield"
+    },
+    "pageRebuildFromReference": {
+      "tools": [
+        "web.open",
+        "web.screenshot",
+        "image.detectLayout",
+        "image.detectUIComponents",
+        "ui.mapToComponentTree",
+        "code.generatePage",
+        "uiQualityControl"
+      ],
+      "description": "End-to-end: take a reference URL/screenshot and generate a production-ready page using your component stack.",
+      "icon": "wand"
+    }
+  }
+}
